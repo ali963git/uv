@@ -221,7 +221,7 @@ reqwest-middleware = { version = "0.4.2", package = "astral-reqwest-middleware",
 reqwest-retry = { version = "0.8.0", package = "astral-reqwest-retry", features = [
   "tracing",
 ] }
-rkyv = { version = "0.8.14", features = ["bytecheck"] }
+rkyv = { version = "0.8.16", features = ["bytecheck"] }
 rmp-serde = { version = "1.3.0" }
 rust-netrc = { version = "0.1.2" }
 rustc-hash = { version = "2.0.0" }
