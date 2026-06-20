@@ -20,7 +20,7 @@ babel==2.14.0
     # via jupyterlab-server
 beautifulsoup4==4.12.3
     # via nbconvert
-bleach==6.1.0
+bleach==6.4.0
     # via nbconvert
 certifi==2023.11.17
     # via requests
